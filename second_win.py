@@ -105,8 +105,13 @@ class TestWin(QWidget):
 
 
    def next_click(self):
+       # no continuar si la edad o algún pulso está vacío o no es un número
+       for campo in (self.line_age, self.line_test1, self.line_test2, self.line_test3):
+           if not campo.text().strip().isdecimal():
+               campo.setFocus()
+               return
        self.hide()
-       self.exp = Experiment(int(self.line_age.text()), self.line_test1.text(), self.line_test2.text(), self.line_test2.text())
+       self.exp = Experiment(int(self.line_age.text()), self.line_test1.text(), self.line_test2.text(), self.line_test3.text())
        self.fw = FinalWin(self.exp)
 
 

@@ -1,3 +1,4 @@
+from PyQt5.QtCore import QTime
 
 win_x, win_y = 200, 100
 win_width, win_height = 1000, 600
@@ -16,8 +17,8 @@ txt_name = 'Introduzca su nombre completo'
 txt_hintname = "0"
 txt_hintage = ""
 txt_test1 = 'Acuestese y tome su pulso durante 15 segundos. Haga clic en el boton "Iniciar primera prueba" para iniciar el temporizador. \nEscriba el resultado en el campo adecuado.'
-txt_test2 = 'Realice 30 sentadillas en 45 segundos. Para hacer esto haga clic en el botón"Empezar a hacer sentadillas" \npara iniciar el contador de sentadillas.
-txt_test3 = 'Acuéstese y tome su pulso de los primeros 15 segundos del minuto, luego durante los ultimos 15 segundos del minuto.\nPresione el botón "Inicar prueba final" para iniciar el temporizador.\nlos segundos que deberían medirse se indican en verde y los segundos que no deben medirse se indican en negro. Escriba los resultados en los campos adecuados''
+txt_test2 = 'Realice 30 sentadillas en 45 segundos. Para hacer esto haga clic en el botón"Empezar a hacer sentadillas" \npara iniciar el contador de sentadillas.'
+txt_test3 = 'Acuéstese y tome su pulso de los primeros 15 segundos del minuto, luego durante los ultimos 15 segundos del minuto.\nPresione el botón "Inicar prueba final" para iniciar el temporizador.\nlos segundos que deberían medirse se indican en verde y los segundos que no deben medirse se indican en negro. Escriba los resultados en los campos adecuados'
 txt_sendresults = 'Enviar los resultados'
 txt_hinttest1 = '0'
 txt_hinttest2 = '0'
